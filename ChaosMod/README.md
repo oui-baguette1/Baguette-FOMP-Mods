@@ -27,7 +27,10 @@
 3. Launch the game like normal (first time might take longer than expected). You should see the mod in the list of detected mods
 
 # Changelog:
-## *V0.1.0:*
+## *V0.1.0-beta2:*
+* Melon compatability added
+* License for used libraries are now properly included
+## *V0.1.0-beta:*
 * Fixed bugs from last playtest
 * Fixed duration of hazardous events being outrageous (night 7 was 40 seconds instead of 12)
 * Added visual indicator to see which players have the mod and if the mod will work
